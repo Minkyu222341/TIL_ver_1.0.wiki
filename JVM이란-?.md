@@ -58,8 +58,8 @@
 * Heap은 크게 New/Young 영역, Old 영역, Permanent Generation 3 영역으로 나뉜다. java8 이후에는 Permanent 영역이 Metaspace 영역으로 바뀌었다.
 
 ---
-https://code-lab1.tistory.com/
-
+https://code-lab1.tistory.com
+https://8iggy.tistory.com/229
 
 
 
